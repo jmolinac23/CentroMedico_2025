@@ -84,7 +84,7 @@ Crear base de datos SaludDigital_2025 y colección pacientes
 Insertar los registros limpios desde CSV.
 
 ### 🧩 Fase 6 – Visualización de Datos
-Usar matplotlib y pandas para mostrar:
+Usar matplotlib y pandas para mostrar::
 1.	Gráfico de barras: número de pacientes atendidos por servicio.
 2.	Gráfico circular: distribución por sexo.
 3.	Histograma: distribución de edades.
